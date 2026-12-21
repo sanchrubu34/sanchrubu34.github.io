@@ -1,0 +1,929 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>法瓷车文ch_法瓷车文ch工作室_法瓷车文ch作品与资讯</title>
+<meta name="description" content="法瓷车文ch官方网站，汇聚法瓷车文ch工作室的主题作品、创作资讯、案例解析与更新动态，呈现法瓷车文ch的完整品牌世界。">
+<meta name="keywords" content="法瓷车文ch,法瓷车文ch工作室,法瓷车文ch作品">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="法瓷车文ch_法瓷车文ch工作室_法瓷车文ch作品与资讯">
+<meta property="og:description" content="法瓷车文ch官方网站，汇聚法瓷车文ch工作室的主题作品、创作资讯、案例解析与更新动态。">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#123c4a">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --ink:#12222b;
+  --ink-soft:#3c515c;
+  --paper:#f2f4f1;
+  --paper-2:#e6ebe8;
+  --brand:#12596b;
+  --brand-2:#1d7f8f;
+  --accent:#c25a2e;
+  --accent-soft:#f0dfd4;
+  --line:#cfd9d7;
+  --white:#fbfcfb;
+  --radius:14px;
+  --shadow:0 10px 28px rgba(18,34,43,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover,a:focus-visible{color:var(--accent);}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px;}
+::selection{background:var(--brand);color:#fff;}
+.wrap{width:min(100% - 2.4rem,var(--maxw));margin-inline:auto;}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(242,244,241,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.85rem 0;flex-wrap:wrap;}
+.logo{
+  font-size:1.36rem;font-weight:800;letter-spacing:.5px;color:var(--brand);
+  display:flex;align-items:center;gap:.55rem;
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:9px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:800;
+  flex:none;
+}
+.nav-toggle{
+  margin-left:auto;display:none;
+  background:var(--white);border:1px solid var(--line);border-radius:10px;
+  padding:.5rem .8rem;font-size:.95rem;color:var(--ink);cursor:pointer;
+}
+.main-nav{margin-left:auto;}
+.main-nav ul{display:flex;gap:.3rem;list-style:none;margin:0;padding:0;flex-wrap:wrap;}
+.main-nav a{
+  display:block;padding:.45rem .78rem;border-radius:9px;font-size:.95rem;
+  color:var(--ink-soft);transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--paper-2);color:var(--brand);}
+.main-nav a.active{background:var(--brand);color:#fff;}
+
+/* Hero */
+.hero{
+  background:linear-gradient(160deg,#0f4a59 0%,#12596b 55%,#1d7f8f 100%);
+  color:#eef6f6;padding:4.2rem 0 3.6rem;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -8% -30% 55%;
+  width:60vw;height:60vw;border-radius:50%;
+  background:radial-gradient(circle,rgba(255,255,255,.16),transparent 68%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;position:relative;z-index:1;}
+.hero h1{font-size:clamp(1.8rem,4vw,2.85rem);line-height:1.28;margin:0 0 1rem;font-weight:800;letter-spacing:.5px;}
+.hero h1 em{font-style:normal;color:#ffd7b8;}
+.hero p.lead{font-size:1.02rem;color:#d3e6e8;margin:0 0 1.5rem;max-width:34em;}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;}
+.btn{
+  display:inline-block;padding:.72rem 1.35rem;border-radius:11px;font-weight:700;
+  font-size:.96rem;border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+}
+.btn-primary{background:var(--accent);color:#fff;}
+.btn-primary:hover{background:#a9491f;color:#fff;transform:translateY(-2px);box-shadow:0 8px 18px rgba(0,0,0,.22);}
+.btn-ghost{background:transparent;border-color:rgba(255,255,255,.55);color:#eaf4f4;}
+.btn-ghost:hover{background:rgba(255,255,255,.14);color:#fff;}
+.hero-figure{border-radius:var(--radius);overflow:hidden;box-shadow:0 18px 44px rgba(0,0,0,.28);}
+.hero-stats{display:flex;gap:1.8rem;margin-top:1.8rem;flex-wrap:wrap;}
+.hero-stats div{min-width:88px;}
+.hero-stats strong{display:block;font-size:1.5rem;color:#fff;line-height:1.2;}
+.hero-stats span{font-size:.83rem;color:#bcd8dc;}
+
+/* Sections */
+section{padding:3.4rem 0;}
+.sec-head{max-width:720px;margin-bottom:1.9rem;}
+.sec-head h2{font-size:clamp(1.4rem,2.6vw,1.95rem);margin:0 0 .6rem;color:var(--brand);letter-spacing:.4px;}
+.sec-head p{margin:0;color:var(--ink-soft);}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:2px;text-transform:uppercase;
+  color:var(--accent);font-weight:700;margin-bottom:.5rem;
+}
+
+#about{background:var(--white);}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:start;}
+.about-figure{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);}
+.about-text p{margin:0 0 1rem;}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.2rem;}
+.tag{
+  background:var(--accent-soft);color:#8c3d17;font-size:.82rem;font-weight:600;
+  padding:.32rem .78rem;border-radius:999px;
+}
+
+/* Works */
+#works{background:var(--paper);}
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.4rem;align-items:center;}
+.filter-btn{
+  background:var(--white);border:1px solid var(--line);border-radius:999px;
+  padding:.4rem .95rem;font-size:.88rem;color:var(--ink-soft);cursor:pointer;transition:.2s;
+}
+.filter-btn:hover{border-color:var(--brand);color:var(--brand);}
+.filter-btn.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.search-box{margin-left:auto;display:flex;gap:.4rem;}
+.search-box input{
+  border:1px solid var(--line);border-radius:999px;padding:.42rem .9rem;font-size:.9rem;
+  background:var(--white);color:var(--ink);min-width:170px;
+}
+.search-box input:focus{outline:2px solid var(--brand-2);outline-offset:2px;}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:var(--brand-2);}
+.card-img{position:relative;aspect-ratio:16/10;overflow:hidden;background:var(--paper-2);}
+.card-img img{width:100%;height:100%;object-fit:cover;transition:transform .5s;}
+.card:hover .card-img img{transform:scale(1.06);}
+.card-badge{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(18,89,107,.92);color:#fff;
+  font-size:.74rem;padding:.22rem .6rem;border-radius:6px;font-weight:700;letter-spacing:.5px;
+}
+.card-body{padding:1.05rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+.card-body h3{margin:0;font-size:1.06rem;color:var(--ink);}
+.card-body p{margin:0;font-size:.9rem;color:var(--ink-soft);flex:1;}
+.card-meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;font-size:.8rem;color:#6b808a;margin-top:.3rem;}
+.card-actions{display:flex;gap:.5rem;}
+.act{
+  background:var(--paper-2);border:1px solid transparent;border-radius:8px;
+  padding:.28rem .6rem;font-size:.8rem;color:var(--ink-soft);cursor:pointer;transition:.2s;
+  display:inline-flex;align-items:center;gap:.32rem;
+}
+.act:hover{background:#dbe4e1;color:var(--brand);}
+.act.liked{background:#f6ded5;color:#b0451c;font-weight:700;}
+.act.saved{background:#d6ece8;color:#12596b;font-weight:700;}
+.empty{grid-column:1/-1;text-align:center;padding:2.4rem 1rem;color:var(--ink-soft);background:var(--white);border:1px dashed var(--line);border-radius:var(--radius);}
+
+/* News */
+#news{background:var(--white);}
+.news-list{display:grid;gap:1rem;}
+.news-item{
+  display:grid;grid-template-columns:120px 1fr;gap:1.2rem;align-items:start;
+  background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem 1.2rem;transition:box-shadow .2s,border-color .2s;
+}
+.news-item:hover{box-shadow:var(--shadow);border-color:var(--brand-2);}
+.news-date{
+  font-weight:800;color:var(--brand);line-height:1.2;
+}
+.news-date small{display:block;font-weight:500;color:#6b808a;font-size:.76rem;}
+.news-item h3{margin:0 0 .35rem;font-size:1.05rem;}
+.news-item p{margin:0;font-size:.92rem;color:var(--ink-soft);}
+
+/* Guide / steps */
+#guide{background:linear-gradient(180deg,var(--paper-2),var(--paper));}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;counter-reset:step;}
+.step{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem 1.1rem;position:relative;transition:transform .2s,box-shadow .2s;
+}
+.step:hover{transform:translateY(-4px);box-shadow:var(--shadow);}
+.step h3{margin:0 0 .45rem;font-size:1rem;color:var(--brand);}
+.step h3::before{
+  counter-increment:step;content:counter(step);
+  display:inline-grid;place-items:center;width:22px;height:22px;border-radius:6px;
+  background:var(--accent);color:#fff;font-size:.76rem;margin-right:.5rem;vertical-align:middle;
+}
+.step p{margin:0;font-size:.9rem;color:var(--ink-soft);}
+
+/* Voices */
+#voices{background:var(--white);}
+.voices{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem;}
+.voice{
+  background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem 1.2rem 1rem;display:flex;flex-direction:column;gap:.7rem;
+}
+.voice blockquote{margin:0;font-size:.94rem;color:var(--ink);line-height:1.7;}
+.voice .who{display:flex;align-items:center;gap:.7rem;}
+.voice .who img{width:42px;height:42px;border-radius:50%;object-fit:cover;}
+.voice .who span{font-size:.86rem;color:var(--ink-soft);}
+.voice .who b{display:block;color:var(--ink);font-size:.92rem;}
+
+/* FAQ */
+#faq{background:var(--paper-2);}
+.faq-list{display:grid;gap:.75rem;max-width:880px;}
+.faq-item{background:var(--white);border:1px solid var(--line);border-radius:12px;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:1rem 1.1rem;font-size:.98rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{color:var(--brand);}
+.faq-q .plus{color:var(--accent);font-size:1.1rem;transition:transform .2s;flex:none;}
+.faq-item.open .faq-q .plus{transform:rotate(45deg);}
+.faq-a{display:none;padding:0 1.1rem 1.1rem;font-size:.92rem;color:var(--ink-soft);}
+.faq-item.open .faq-a{display:block;}
+
+/* Contact */
+#contact{background:linear-gradient(160deg,#0f4a59,#1d7f8f);color:#e9f3f4;}
+#contact .sec-head h2{color:#fff;}
+#contact .sec-head p{color:#c7dee2;}
+#contact .eyebrow{color:#ffc7a1;}
+.contact-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;}
+.contact-form{
+  background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.22);
+  border-radius:var(--radius);padding:1.4rem;
+}
+.contact-form label{display:block;font-size:.86rem;margin:.6rem 0 .3rem;color:#d7e8ea;}
+.contact-form input,.contact-form textarea{
+  width:100%;padding:.6rem .8rem;border-radius:9px;border:1px solid rgba(255,255,255,.32);
+  background:rgba(255,255,255,.94);color:var(--ink);font:inherit;font-size:.92rem;
+}
+.contact-form textarea{min-height:98px;resize:vertical;}
+.contact-form .btn-primary{margin-top:1rem;}
+.info-list{list-style:none;padding:0;margin:0;display:grid;gap:.9rem;}
+.info-list li{background:rgba(255,255,255,.07);border-left:3px solid var(--accent);border-radius:0 10px 10px 0;padding:.85rem 1rem;font-size:.92rem;color:#dcecee;}
+.info-list b{display:block;color:#fff;font-size:.95rem;margin-bottom:.15rem;}
+
+/* Footer */
+.site-footer{background:#0c2b34;color:#a9c4c8;padding:2.6rem 0 1.6rem;font-size:.9rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;}
+.footer-grid h4{color:#fff;font-size:1rem;margin:0 0 .8rem;}
+.footer-grid ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;}
+.footer-grid a{color:#a9c4c8;}
+.footer-grid a:hover{color:#ffc7a1;}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.84rem;}
+
+/* Toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#123c4a;color:#eef6f6;padding:.7rem 1.2rem;border-radius:10px;
+  font-size:.9rem;box-shadow:var(--shadow);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:200;max-width:88vw;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.modal-backdrop{
+  position:fixed;inset:0;background:rgba(9,26,32,.62);display:none;place-items:center;z-index:220;padding:1.2rem;
+}
+.modal-backdrop.show{display:grid;}
+.modal{
+  background:var(--white);border-radius:var(--radius);max-width:460px;width:100%;
+  padding:1.5rem;box-shadow:0 20px 50px rgba(0,0,0,.35);
+}
+.modal h3{margin:0 0 .7rem;color:var(--brand);font-size:1.1rem;}
+.modal p{font-size:.92rem;color:var(--ink-soft);margin:0 0 1rem;}
+.modal .btn-primary{border:0;}
+
+.back-top{
+  position:fixed;right:1.1rem;bottom:1.3rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.05rem;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s,transform .2s;z-index:150;
+}
+.back-top.show{opacity:1;pointer-events:auto;}
+.back-top:hover{background:var(--accent);transform:translateY(-3px);}
+
+/* Responsive */
+@media (max-width:1024px){
+  .cards{grid-template-columns:repeat(2,1fr);}
+  .steps{grid-template-columns:repeat(2,1fr);}
+  .voices{grid-template-columns:1fr;}
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-figure{order:-1;}
+  .contact-grid{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  body{font-size:15.5px;}
+  .nav-toggle{display:block;}
+  .main-nav{
+    margin-left:0;width:100%;flex-basis:100%;
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  .main-nav.open{max-height:420px;}
+  .main-nav ul{flex-direction:column;gap:.2rem;padding-bottom:.6rem;}
+  .main-nav a{padding:.6rem .8rem;}
+  .hero{padding:2.8rem 0 2.6rem;}
+  section{padding:2.6rem 0;}
+  .cards{grid-template-columns:1fr;}
+  .about-grid{grid-template-columns:1fr;}
+  .steps{grid-template-columns:1fr;}
+  .news-item{grid-template-columns:1fr;gap:.4rem;}
+  .search-box{margin-left:0;width:100%;}
+  .search-box input{min-width:0;flex:1;}
+  .footer-grid{grid-template-columns:1fr;}
+  .topbar{font-size:.9rem;}
+}
+@media (max-width:480px){
+  .header-inner{gap:.5rem;}
+  .logo{font-size:1.15rem;}
+  .hero-stats{gap:1.1rem;}
+  .hero-stats strong{font-size:1.25rem;}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"法瓷车文ch",
+  "alternateName":"法瓷车文ch工作室",
+  "url":"https://www.facicherench.example",
+  "description":"法瓷车文ch官方网站，展示法瓷车文ch工作室的系列作品、创作资讯、案例解析与更新动态。",
+  "foundingDate":"2019",
+  "sameAs":["https://www.facicherench.example/works"],
+  "knowsAbout":["法瓷车文ch","法瓷车文ch作品","法瓷车文ch资讯"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"法瓷车文ch",
+  "url":"https://www.facicherench.example",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.facicherench.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="法瓷车文ch 首页">
+      <span class="logo-mark" aria-hidden="true">法</span>法瓷车文ch
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单 ▾</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about" class="nav-link">关于法瓷车文ch</a></li>
+        <li><a href="#works" class="nav-link">系列作品</a></li>
+        <li><a href="#news" class="nav-link">创作资讯</a></li>
+        <li><a href="#guide" class="nav-link">观看与收藏</a></li>
+        <li><a href="#voices" class="nav-link">真实评价</a></li>
+        <li><a href="#faq" class="nav-link">常见问题</a></li>
+        <li><a href="#contact" class="nav-link">联系合作</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow" style="color:#ffc7a1;">品牌官方站点</span>
+      <h1>法瓷车文ch：把一件<em>小物</em>做到值得被记住</h1>
+      <p class="lead">法瓷车文ch是一个围绕日常器物与文字表达持续深耕的创作品牌。我们以瓷、车、文、创四个方面为线索，记录从构思到成品的全过程，让每一次挑选都有理由、有出处、有延续。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#works">浏览法瓷车文ch作品</a>
+        <a class="btn btn-ghost" href="#about">了解品牌来处</a>
+      </div>
+      <div class="hero-stats">
+        <div><strong>7年</strong><span>持续创作</span></div>
+        <div><strong>148件</strong><span>公开作品</span></div>
+        <div><strong>26城</strong><span>合作站点</span></div>
+        <div><strong>4.8/5</strong><span>读者综合评分</span></div>
+      </div>
+    </div>
+    <figure class="hero-figure" style="margin:0;">
+      <img src="https://images.unsplash.com/photo-1513519245088-0e12902e5a38?auto=format&fit=crop&w=1200&q=70" alt="法瓷车文ch工作室工作台上的瓷釉样本与手写文稿" width="1200" height="800" loading="eager">
+    </figure>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">品牌来处</span>
+      <h2>关于法瓷车文ch</h2>
+      <p>一个从陶艺工坊出发、被文字与剪辑重新定义的小型创作团队，用具体的手作态度回应抽象的表达需求。</p>
+    </div>
+    <div class="about-grid">
+      <p class="about-text">
+        <strong>法瓷车文ch</strong>成立于2019年秋，最初只是两三个人在城郊租下的一间小工坊，用来试验瓷釉配方与手写排版。随着成员增加，团队逐渐把注意力从单一器物转向完整的小型叙事：先有瓷的质感，再有车的结构与工具逻辑，最后落到文字与影音的呈现。<br><br>
+        今天的法瓷车文ch工作室保持每年两次集中发布、四次小规模更新的节奏。我们坚持公开设计笔记与失败样本，因为对相信工艺的人来说，看得见的试错过程比成品本身更有说服力。我们的内容由三种材料构成：可触摸的器物、可阅读的文字、可回看的影像。<br><br>
+        在法瓷车文ch的每一件作品背后，都有一份手写记录卡，标注釉料批次、烧成温度、剪辑时间线以及负责成员。我们相信透明能带来信任，也相信信任是长期创作的前提。我们从不追求数量，而是希望每个季度都有至少一件作品，能够经得起三年后重新翻看。
+      </p>
+      <div>
+        <figure class="about-figure" style="margin:0 0 1.2rem;">
+          <img src="https://images.unsplash.com/photo-1493106641515-6b5631de4bb9?auto=format&fit=crop&w=1000&q=70" alt="法瓷车文ch团队在工坊内对瓷釉试样进行编号记录" width="1000" height="700" loading="lazy">
+        </figure>
+        <div class="tags">
+          <span class="tag">法瓷车文ch</span>
+          <span class="tag">手作器物</span>
+          <span class="tag">文字排版</span>
+          <span class="tag">影像剪辑</span>
+          <span class="tag">设计笔记</span>
+          <span class="tag">公开试错</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="works">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">作品档案</span>
+      <h2>法瓷车文ch系列作品</h2>
+      <p>每一件法瓷车文ch作品都经历了选题、打样、返工与归档四个阶段。可按类别筛选，也可输入关键词即时查找。</p>
+    </div>
+
+    <div class="filter-bar" role="group" aria-label="作品类别筛选">
+      <button class="filter-btn active" data-filter="all">全部</button>
+      <button class="filter-btn" data-filter="瓷">瓷作</button>
+      <button class="filter-btn" data-filter="车">车作</button>
+      <button class="filter-btn" data-filter="文">文法</button>
+      <button class="filter-btn" data-filter="创">创录</button>
+      <div class="search-box">
+        <label class="sr-only" for="workSearch" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);">搜索法瓷车文ch作品</label>
+        <input type="search" id="workSearch" placeholder="搜索作品标题或关键词…" autocomplete="off">
+      </div>
+    </div>
+
+    <div class="cards" id="workCards">
+      <article class="card" data-cat="瓷" data-text="素白釉杯 器物 手作">
+        <div class="card-img">
+          <img src="https://images.unsplash.com/photo-1578749556568-bc2c40e68b61?auto=format&fit=crop&w=900&q=70" alt="法瓷车文ch素白釉杯作品，杯沿手作痕迹清晰可见" width="900" height="600" loading="lazy">
+          <span class="card-badge">瓷作</span>
+        </div>
+        <div class="card-body">
+          <h3>素白釉杯 · 第三批次</h3>
+          <p>以低铁釉料反复试烧七次，最终得到略带灰调的白色。杯口保留手拉坯的微弧，握持时指腹有明确的落点。</p>
+          <div class="card-meta">
+            <span>2026年10月</span>
+            <div class="card-actions">
+              <button class="act like" data-likes="126" aria-pressed="false">♥ <span>126</span></button>
+              <button class="act save" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="车" data-text="零件车 工具 结构">
+        <div class="card-img">
+          <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=900&q=70" alt="法瓷车文ch车作系列中的金属零件加工特写镜头" width="900" height="600" loading="lazy">
+          <span class="card-badge">车作</span>
+        </div>
+        <div class="card-body">
+          <h3>零件车 · 旋切与装配</h3>
+          <p>记录一次完整的车削实验：从圆柱坯料到最终装配件，保留每道切削的误差数据，作为后续工坊课程的基础教材。</p>
+          <div class="card-meta">
+            <span>2026年9月</span>
+            <div class="card-actions">
+              <button class="act like" data-likes="98" aria-pressed="false">♥ <span>98</span></button>
+              <button class="act save" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="文" data-text="手写排版 文法 文字">
+        <div class="card-img">
+          <img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=900&q=70" alt="法瓷车文ch文法系列的手写稿件与方格纸排版样张" width="900" height="600" loading="lazy">
+          <span class="card-badge">文法</span>
+        </div>
+        <div class="card-body">
+          <h3>文法 · 方格稿纸的秩序</h3>
+          <p>一组以方格稿纸为基准的文字排版研究，讨论字距、行距与留白如何影响阅读节奏，并给出可复用的版式参数。</p>
+          <div class="card-meta">
+            <span>2026年8月</span>
+            <div class="card-actions">
+              <button class="act like" data-likes="154" aria-pressed="false">♥ <span>154</span></button>
+              <button class="act save" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="创" data-text="影像剪辑 创录 记录">
+        <div class="card-img">
+          <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=900&q=70" alt="法瓷车文ch创录系列的影像剪辑工作台与分镜稿" width="900" height="600" loading="lazy">
+          <span class="card-badge">创录</span>
+        </div>
+        <div class="card-body">
+          <h3>创录 · 一条三分钟时间线</h3>
+          <p>把工坊里一次完整的烧窑过程剪辑成三分钟短片，保留环境声与窑温变化提示，让观众听到温度的呼吸。</p>
+          <div class="card-meta">
+            <span>2026年7月</span>
+            <div class="card-actions">
+              <button class="act like" data-likes="112" aria-pressed="false">♥ <span>112</span></button>
+              <button class="act save" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="瓷" data-text="灰釉盘 器物 釉色">
+        <div class="card-img">
+          <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?auto=format&fit=crop&w=900&q=70" alt="法瓷车文ch灰釉盘作品，盘面呈现细密的窑变纹理" width="900" height="600" loading="lazy">
+          <span class="card-badge">瓷作</span>
+        </div>
+        <div class="card-body">
+          <h3>灰釉盘 · 窑变的一次偶然</h3>
+          <p>原本计划烧制均匀灰釉，因窑位差异得到边缘偏青的结果。我们没有返烧，而是把这次意外完整记录下来。</p>
+          <div class="card-meta">
+            <span>2026年6月</span>
+            <div class="card-actions">
+              <button class="act like" data-likes="87" aria-pressed="false">♥ <span>87</span></button>
+              <button class="act save" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="文" data-text="小册子 文法 编辑">
+        <div class="card-img">
+          <img src="https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?auto=format&fit=crop&w=900&q=70" alt="法瓷车文ch文法系列的小册子装帧与内页细节" width="900" height="600" loading="lazy">
+          <span class="card-badge">文法</span>
+        </div>
+        <div class="card-body">
+          <h3>文法 · 六十六页小册子</h3>
+          <p>把一年的设计笔记压缩成六十六页小册子，采用裸脊装订，可完全摊平阅读，方便读者在页边批注。</p>
+          <div class="card-meta">
+            <span>2026年5月</span>
+            <div class="card-actions">
+              <button class="act like" data-likes="143" aria-pressed="false">♥ <span>143</span></button>
+              <button class="act save" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="news">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">更新动态</span>
+      <h2>法瓷车文ch创作资讯</h2>
+      <p>记录法瓷车文ch在配方、工艺与呈现方式上的最近进展，所有数据均来自团队内部周会纪要整理。</p>
+    </div>
+    <div class="news-list">
+      <article class="news-item">
+        <div class="news-date">12.01<small>2026</small></div>
+        <div>
+          <h3>冬季釉料批次完成第七轮试烧</h3>
+          <p>本轮试烧重点解决白釉在薄胎上的缩釉问题，通过延长降温区间两小时，缩釉率由 12% 降至 3%。新批次将于下月进入小批量制作，优先供应长期合作的二十六座城市站点。</p>
+        </div>
+      </article>
+      <article class="news-item">
+        <div class="news-date">11.18<small>2026</small></div>
+        <div>
+          <h3>车作系列新增两支专用刀具</h3>
+          <p>为配合小型装配件的倒角需求，车作组自行改制了两支窄面刀具，并把改制过程写成图文笔记。相关参数已在法瓷车文ch作品详情中公开，供工坊同行参考。</p>
+        </div>
+      </article>
+      <article class="news-item">
+        <div class="news-date">11.05<small>2026</small></div>
+        <div>
+          <h3>文法栏目启动读者批注回收计划</h3>
+          <p>第一批六十六页小册子发出后，我们收到了三十九份页面批注扫描件。团队将把高频问题整理成附录，预计在春季更新时随书发布。</p>
+        </div>
+      </article>
+      <article class="news-item">
+        <div class="news-date">10.22<small>2026</small></div>
+        <div>
+          <h3>创录栏目完成年度影像归档</h3>
+          <p>全年共拍摄素材 217 小时，剪辑成片 11 条，总时长控制在 40 分钟以内。所有原始素材按窑次与施工段分类，标注了可复用镜头编号。</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="guide">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">使用指引</span>
+      <h2>如何观看与收藏法瓷车文ch</h2>
+      <p>初次接触法瓷车文ch的朋友，可以按下面四步循序了解，避免只看成品而错过过程。</p>
+    </div>
+    <div class="steps">
+      <article class="step">
+        <h3>先看过程</h3>
+        <p>建议从创录系列的短片入手，三到五分钟就能看清一件作品从坯料到成品的完整路径，比直接翻图集更有信息量。</p>
+      </article>
+      <article class="step">
+        <h3>再读笔记</h3>
+        <p>文法栏目下的设计笔记会解释每一次调整的原因。阅读时可以先看结论，再回到参数部分，理解取舍的依据。</p>
+      </article>
+      <article class="step">
+        <h3>标记收藏</h3>
+        <p>遇到想反复查看的作品，用收藏按钮保存到本地列表，方便之后对照色泽、结构与排版参数，不必再逐页翻找。</p>
+      </article>
+      <article class="step">
+        <h3>参与反馈</h3>
+        <p>通过联系表单提交使用感受或改进建议。被采纳的反馈会出现在下一季度的更新说明里，并标注提交时间。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="voices">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">真实回声</span>
+      <h2>来自读者的评价</h2>
+      <p>以下评价整理自法瓷车文ch作品留言与季度回访记录，已获本人同意发布。</p>
+    </div>
+    <div class="voices">
+      <article class="voice">
+        <blockquote>“我先是被素白釉杯的样子吸引，后来发现每批次的参数都写得清清楚楚，用起来心里有数。这种坦诚在同类型品牌里不多见。”</blockquote>
+        <div class="who">
+          <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=160&q=70" alt="读者林女士的头像照片" width="84" height="84" loading="lazy">
+          <span><b>林青</b>杭州 · 长期订阅者</span>
+        </div>
+      </article>
+      <article class="voice">
+        <blockquote>“文法栏目的小册子我放在工作台上，摊平之后可以直接在页边写批注。裸脊装订这个决定很实用，翻起来不费劲。”</blockquote>
+        <div class="who">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=160&q=70" alt="读者陈先生的头像照片" width="84" height="84" loading="lazy">
+          <span><b>陈致远</b>成都 · 设计从业者</span>
+        </div>
+      </article>
+      <article class="voice">
+        <blockquote>“看完零件车那篇之后，我照着公开的参数改了自己的夹具，误差确实小了一截。公开试错这件事，对普通用户的帮助是实实在在的。”</blockquote>
+        <div class="who">
+          <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=160&q=70" alt="读者周女士的头像照片" width="84" height="84" loading="lazy">
+          <span><b>周沐</b>青岛 · 手工爱好者</span>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">问答</span>
+      <h2>关于法瓷车文ch的常见问题</h2>
+      <p>点击问题即可展开答案，涵盖内容更新、作品获取与使用方式。</p>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">法瓷车文ch多久更新一次内容？<span class="plus">+</span></button>
+        <div class="faq-a">法瓷车文ch保持每年两次集中发布、四次小规模更新的节奏。集中发布通常在春秋两季，小规模更新以单品试作、设计笔记和短影像为主。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">作品页面里的参数可以直接用于自己制作吗？<span class="plus">+</span></button>
+        <div class="faq-a">可以。法瓷车文ch故意公开釉料批次、烧成温度与剪辑时间线等参数，就是希望这些记录能成为他人的参考。使用时建议先小范围试做，再根据自家设备微调参数。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">如何在站点上收藏和追问某件作品？<span class="plus">+</span></button>
+        <div class="faq-a">每张作品卡片都有收藏按钮，点击后状态会保留在当前页面。想进一步追问细节，可以在联系表单中写明作品名称与问题方向，我们会在三个工作日内回复。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">是否接受外部工坊或品牌的联名合作？<span class="plus">+</span></button>
+        <div class="faq-a">接受，但更看重对方是否认同公开过程的做法。合作前我们会先交换做一次小型试作，确认工艺路径契合后再讨论正式联名。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">评论与反馈会被采纳吗？<span class="plus">+</span></button>
+        <div class="faq-a">会被采纳。每季度我们会从回访与留言中挑选若干条可执行的建议，在更新说明里标注来源与提交时间，并附带我们的处理结论。</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">联系法瓷车文ch</span>
+      <h2>投稿与商务沟通入口</h2>
+      <p>需要了解作品获取方式、联名合作或提出改进建议，都可以通过下面的表单直接联系法瓷车文ch工作室。</p>
+    </div>
+    <div class="contact-grid">
+      <form class="contact-form" id="contactForm" novalidate>
+        <label for="cName">称呼</label>
+        <input id="cName" name="name" type="text" placeholder="怎么称呼您" required>
+        <label for="cEmail">联系邮箱</label>
+        <input id="cEmail" name="email" type="email" placeholder="用于接收回复" required>
+        <label for="cMsg">主题与内容</label>
+        <textarea id="cMsg" name="message" placeholder="例如：想了解素白釉杯第三批次的上手参数" required></textarea>
+        <button class="btn btn-primary" type="submit">提交意向</button>
+      </form>
+      <ul class="info-list">
+        <li><b>工作室地址</b>城郊工坊区七号院，需提前预约参观。</li>
+        <li><b>接待时间</b>周二至周六 10:00–18:00，周日仅接受邮件咨询。</li>
+        <li><b>回复周期</b>一般三个工作日内回复，集中发布期会稍有延后。</li>
+        <li><b>合作入口</b>联名与课程合作请在主题中注明“合作”二字，便于分拣。</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>法瓷车文ch</h4>
+        <p>以瓷为质、以车为法、以文为骨、以创为录，记录一件小物从构思到成品的所有痕迹。法瓷车文ch希望每一次更新都值得等待。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#about">关于法瓷车文ch</a></li>
+          <li><a href="#works">系列作品</a></li>
+          <li><a href="#news">创作资讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容分区</h4>
+        <ul>
+          <li><a href="#works">瓷作 · 手作器物</a></li>
+          <li><a href="#works">车作 · 结构实验</a></li>
+          <li><a href="#works">文法 · 排版笔记</a></li>
+          <li><a href="#works">创录 · 影像归档</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 法瓷车文ch工作室 保留所有权利</span>
+      <span>法瓷车文ch · 主题作品与创作资讯官方站点</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="回到页面顶部">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-backdrop" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">感谢您的提交</h3>
+    <p id="modalText">我们已收到您的意向信息，法瓷车文ch工作室会在三个工作日内通过您留下的邮箱回复。</p>
+    <button class="btn btn-primary" id="modalClose" type="button">知道了</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var toggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.textContent = open ? '收起 ▴' : '菜单 ▾';
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        nav.classList.remove('open');
+        toggle.setAttribute('aria-expanded','false');
+        toggle.textContent = '菜单 ▾';
+      }
+    });
+  });
+
+  // 导航高亮
+  var sections = document.querySelectorAll('main section[id]');
+  var navLinks = document.querySelectorAll('.nav-link');
+  function updateActive(){
+    var pos = window.scrollY + 140, current = '';
+    sections.forEach(function(s){
+      if(s.offsetTop <= pos) current = s.id;
+    });
+    navLinks.forEach(function(l){
+      l.classList.toggle('active', l.getAttribute('href') === '#' + current);
+    });
+  }
+  window.addEventListener('scroll', updateActive, {passive:true});
+  updateActive();
+
+  // 回到顶部
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    backTop.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // 作品筛选 + 搜索
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#workCards .card'));
+  var filterBtns = document.querySelectorAll('.filter-btn');
+  var searchInput = document.getElementById('workSearch');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(c){
+      var catOK = (currentFilter === 'all') || c.dataset.cat === currentFilter;
+      var text = (c.dataset.text + ' ' + c.innerText).toLowerCase();
+      var kwOK = !kw || text.indexOf(kw) !== -1;
+      var show = catOK && kwOK;
+      c.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    var empty = document.getElementById('emptyState');
+    if(!visible){
+      if(!empty){
+        empty = document.createElement('div');
+        empty.id = 'emptyState';
+        empty.className = 'empty';
+        empty.textContent = '没有找到匹配的法瓷车文ch作品，换个关键词或切换类别试试。';
+        document.getElementById('workCards').appendChild(empty);
+      }
+    } else if(empty){
+      empty.remove();
+    }
+  }
+
+  filterBtns.forEach(function(b){
+    b.addEventListener('click', function(){
+      filterBtns.forEach(function(x){ x.classList.remove('active'); });
+      b.classList.add('active');
+      currentFilter = b.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  // 点赞与收藏
+  document.querySelectorAll('.act.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.dataset.likes, 10);
+      var numEl = btn.querySelector('span');
+      var on = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      numEl.textContent = on ? (base + 1) : base;
+      showToast(on ? '已为这件法瓷车文ch作品点赞' : '已取消点赞');
+    });
+  });
+  document.querySelectorAll('.act.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      btn.textContent = on ? '已收藏' : '收藏';
+      showToast(on ? '已收藏到本地列表' : '已取消收藏');
+    });
+  });
+
+  // FAQ 折叠
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  // 联系表单 → 弹窗
+  var modal = document.getElementById('modal');
+  var modalClose = document.getElementById('modalClose');
+  var form = document.getElementById('contactForm');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('cName').value.trim();
+    var email = document.getElementById('cEmail').value.trim();
+    var msg = document.getElementById('cMsg').value.trim();
+    if(!name || !email || !msg){
+      showToast('请完整填写称呼、邮箱与内容');
+      return;
+    }
+    if(email.indexOf('@') === -1 || email.indexOf('.') === -1){
+      showToast('邮箱格式看起来不正确，请检查');
+      return;
+    }
+    document.getElementById('modalText').textContent = name + '，我们已收到您的意向信息，法瓷车文ch工作室会在三个工作日内通过 ' + email + ' 回复。';
+    modal.classList.add('show');
+    form.reset();
+  });
+  modalClose.addEventListener('click', function(){ modal.classList.remove('show'); });
+  modal.addEventListener('click', function(e){ if(e.target === modal) modal.classList.remove('show'); });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modal.classList.contains('show')) modal.classList.remove('show');
+  });
+})();
+</script>
+</body>
+</html>
